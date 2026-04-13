@@ -1,0 +1,12 @@
+Model Performance Summary
+=========================
+
+Best model by RMSE: Naive Forecast (RMSE=1756.712, MAE=286.105, MAPE=7.501)
+Best model by MAE: Holt-Winters Exponential Smoothing (RMSE=1767.763, MAE=274.038, MAPE=7.805)
+Worst model by RMSE: Random Forest Regression (RMSE=3612.394, MAE=470.021, MAPE=9.081)
+
+Interpretation Notes
+--------------------
+Lower MAE and RMSE indicate better forecasting performance.
+RMSE penalizes larger forecast errors more strongly than MAE.
+If a simple statistical model outperforms a machine-learning model, this suggests that the available data may favour parsimonious time-series methods.
